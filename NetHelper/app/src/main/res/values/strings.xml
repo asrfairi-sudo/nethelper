@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مساعد الراوتر</string>
+    <string name="ip_label">الآي بي بتاع تليفونك على الواي فاي:</string>
+    <string name="ip_loading">بجيب الآي بي…</string>
+    <string name="ip_none">مش لاقي آي بي. اتأكد إنك متوصل بالواي فاي وجرب تحدّث.</string>
+    <string name="copy_ip">انسخ الآي بي</string>
+    <string name="refresh">حدّث</string>
+    <string name="copied">اتنسخ. تقدر تلزقه في صفحة الراوتر.</string>
+    <string name="router_label">عنوان صفحة الراوتر:</string>
+    <string name="router_hint">192.168.1.1</string>
+    <string name="open_router">افتح صفحة الراوتر</string>
+    <string name="no_browser">مفيش متصفح على الجهاز يفتح العنوان ده.</string>
+    <string name="footnote">العنوان الافتراضي 192.168.1.1. لو مش فاتح، جرب 192.168.0.1 أو 192.168.1.254، أو شوف العنوان مكتوب على ظهر الراوتر.</string>
+</resources>
